@@ -134,7 +134,7 @@ img {
   inset: 0;
   background:
     linear-gradient(rgba(4, 25, 17, 0.42), rgba(4, 25, 17, 0.68)),
-    url("https://your-domain.vercel.app/images/couple1.jpg") center 15% / cover;
+    url("images/couple1.jpg") center 15% / cover;
   transform: scale(1.02);
   animation: heroSlowZoom 22s ease-in-out infinite alternate;
 }
